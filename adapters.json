@@ -1,0 +1,30 @@
+{
+  "clock": {
+    "description": "Windows Clock stopwatch",
+    "appId": "Microsoft.WindowsAlarms_8wekyb3d8bbwe!App",
+    "processes": ["ApplicationFrameHost", "Time"],
+    "windowTitle": "^Clock$",
+    "ready": "StopwatchPlayPauseButton",
+    "navigation": {
+      "menu": "MenuButton",
+      "page": "StopwatchButton"
+    },
+    "actions": {
+      "start": {
+        "invoke": "StopwatchPlayPauseButton",
+        "expect": { "id": "StopwatchPlayPauseButton", "name": "Pause" },
+        "summary": "Stopwatch running"
+      },
+      "pause": {
+        "invoke": "StopwatchPlayPauseButton",
+        "expect": { "id": "StopwatchPlayPauseButton", "name": "Start" },
+        "summary": "Stopwatch paused"
+      },
+      "reset": {
+        "invoke": "StopWatchResetButton",
+        "expect": { "id": "StopwatchTimerText", "name": "0 hours 0 minutes 0 seconds 0 centiseconds" },
+        "summary": "Stopwatch reset"
+      }
+    }
+  }
+}

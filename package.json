@@ -1,0 +1,24 @@
+{
+  "name": "petaldesk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Windows desktop assistant with voice, window-aware callouts, and interruptible automation",
+  "license": "MIT",
+  "author": "SanthoshkumarSampathkumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/santhoshkumarsampathkumar/petaldesk.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "powershell.exe -NoProfile -STA -File Start-PetalDesk.ps1",
+    "test": "node verify.mjs",
+    "test:offline-desktop": "node verify.mjs --offline-desktop",
+    "test:desktop": "node verify.mjs --desktop",
+    "test:speech": "node verify.mjs --speech",
+    "test:voice-action": "node verify.mjs --voice-action",
+    "package:windows": "powershell.exe -NoProfile -File scripts/Package-Windows.ps1"
+  }
+}
