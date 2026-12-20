@@ -18,7 +18,8 @@ if ((Test-Path -LiteralPath $zip) -or (Test-Path -LiteralPath $checksum)) {
 $files = @(
     'PetalDesk.cmd', 'Start-PetalDesk.ps1', 'assistant.mjs', 'desktop.ps1',
     'adapters.json', 'Overlay.cs', 'package.json', 'README.md', 'BENCHMARKS.md', 'LICENSE',
-    'CONTRIBUTING.md', 'RELEASING.md', 'verify.mjs', 'scripts/Package-Windows.ps1'
+    'CONTRIBUTING.md', 'RELEASING.md', 'verify.mjs', 'scripts/Package-Windows.ps1',
+    'docs/setup.md', 'docs/architecture.md'
 )
 $stage = Join-Path $OutputDirectory ('.stage-' + [Guid]::NewGuid())
 $bundle = Join-Path $stage $name
@@ -48,5 +49,5 @@ try {
     foreach ($file in $files) {
         Remove-Item -LiteralPath (Join-Path $bundle $file) -ErrorAction SilentlyContinue
     }
-    Remove-Item -LiteralPath $stagedZip,$stagedChecksum,(Join-Path $bundle 'scripts'),$bundle,$stage -ErrorAction SilentlyContinue
+    Remove-Item -LiteralPath $stagedZip,$stagedChecksum,(Join-Path $bundle 'scripts'),(Join-Path $bundle 'docs'),$bundle,$stage -ErrorAction SilentlyContinue
 }

@@ -4,6 +4,8 @@ PetalDesk is an open-source alternative to Skydive for Windows. It brings typed 
 
 **Version 0.1.0** is an early release. The verified action adapters cover Calculator, Notepad, and Windows Clock. Window inspection works with apps that expose accessible controls. The project is independent of Skydive and uses Windows UI Automation.
 
+[Download the v0.1.0 Windows preview](https://github.com/santhoshkumarsampathkumar/petaldesk/releases/tag/v0.1.0) · [Setup and troubleshooting](docs/setup.md) · [Architecture and adapters](docs/architecture.md)
+
 ## Quick start
 
 Use Windows 11 in an interactive desktop session with Node.js 22 or newer and the included Windows PowerShell 5.1. Extract the Windows ZIP and double-click **PetalDesk.cmd**, or start it from a source checkout:
